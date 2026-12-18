@@ -8,6 +8,13 @@ Kleiner HTTP-Listener (Python, Port 5000 auf 127.0.0.1), der Webhook-Events entg
 - Die Route `/` (GET) liefert `{"status":"ok"}` als Health-Check.
 - Öffentlich erreichbar über Cloudflare Tunnel als `webhook.p-h-c.uk`.
 
+## Datenbank anlegen
+
+    scripts/create_schema.sh          # mit Zugangsdaten aus .env
+    scripts/create_schema.sh --root   # als root per sudo mysql
+
+Das Skript führt `sql/schema.sql` aus (idempotent, `IF NOT EXISTS`).
+
 ## Setup
 
     python3 -m venv .venv
