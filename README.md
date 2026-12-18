@@ -6,7 +6,7 @@ Kleiner HTTP-Listener (Python, Port 5000 auf 127.0.0.1), der Webhook-Events entg
 - `presence`-Events → Tabelle `presence_events`
 - Andere Events werden nur geloggt.
 - Die Route `/` (GET) liefert `{"status":"ok"}` als Health-Check.
-- Öffentlich erreichbar über Cloudflare Tunnel als `webhook.p-h-c.uk`.
+- Öffentlich erreichbar über Cloudflare Tunnel als `webhook.example.com`.
 
 ## Datenbank anlegen
 
